@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Document</title>
+    <style>
+        .container-1{
+           display: flex;
+          /* align-items: flex-start;*/
+           align-items: center;
+        }
+        .container-1 div,.container-2 div{
+            border: 1px #ccc solid;
+            padding: 10px;
+        }
+         .container-2{
+           display: flex;
+           justify-content:space-between;
+        }
+        .box-1{
+flex: 2;
+order:2;
+        }
+        .box-2{
+flex:1;
+        }
+        .box-3{
+flex:1;
+order: 1;
+        }
+        .container-2.box{
+            width:10%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-1">
+        <div class="box-1">
+            <h1>Box One</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, recusandae. Sint voluptates minus excepturi impedit provident. Quod provident ducimus maxime laudantium velit aspernatur aliquam dolore odit, hic veritatis aut obcaecati.</p>
+        </div>      
+            <div class="box-2">
+            <h1>Box Two</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, recusandae. Sint voluptates minus excepturi impedit provident. Quod provident ducimus maxime laudantium velit aspernatur aliquam dolore odit, hic veritatis aut obcaecati.</p>
+            </div>       
+            <div class="box-3">
+            <h1>Box Three</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, recusandae. Sint voluptates minus excepturi impedit provident. Quod provident ducimus maxime laudantium velit aspernatur aliquam dolore odit, hic veritatis aut obcaecati.</p>
+        </div>
+    </div>
+    <div class="container-2">
+        <div class="container-2.box">
+            <h1>Box foure</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, recusandae. Sint voluptates minus excepturi impedit provident. Quod provident ducimus maxime laudantium velit aspernatur aliquam dolore odit, hic veritatis aut obcaecati.</p>
+        </div>      
+            <div class="container-2.box">
+            <h1>Box five</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, recusandae. Sint voluptates minus excepturi impedit provident. Quod provident ducimus maxime laudantium velit aspernatur aliquam dolore odit, hic veritatis aut obcaecati.</p>
+            </div>       
+            <div class="container-2.box">
+            <h1>Box six</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, recusandae. Sint voluptates minus excepturi impedit provident. Quod provident ducimus maxime laudantium velit aspernatur aliquam dolore odit, hic veritatis aut obcaecati.</p>
+        </div>
+    </div>
+</body>
+</html>

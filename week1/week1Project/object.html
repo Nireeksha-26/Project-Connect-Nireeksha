@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Object in local storage</title>
+</head>
+<body>
+   <h2 id="title">Object in local storage</h2> 
+
+<script type="text/javascript">
+    let myObj={
+        name:"Dormic",
+        age:56
+    };
+    let myObj_serialized=JSON.stringify(myObj);
+   // console.log(myObj_serialized)
+    localStorage.setItem("myObj",myObj_serialized);
+   // console.log(localStorage);
+   let myObj_deserialized=JSON.parse(localStorage.getItem("myObj"));
+   console.log(myObj_deserialized);
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me - Portfolio</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Nireeksha Acharya</h1>
+        </div>
+        <nav class="navbar">
+            <button id="menu-toggle" class="menu-button">☰</button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contacts">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Hello and Welcome To My Portfolio!</h2>
+            <p>I’m Nireeksha Acharya, a tech enthusiast and budding web developer who loves turning ideas into reality.</p>
+        </div>
+    </section>
+
+    <section id="about" class="section-about">
+        <div class="content-container">
+            <img src="img.jpg" alt="Nireeksha's Photo" class="about-image">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>Hi there! I’m Nireeksha, someone who is always curious and motivated to learn new skills. My goal is to keep exploring technology, build creative projects, and grow both personally and professionally.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Frontend Development</h3>
+                <p>Experienced in HTML, CSS, and JavaScript to design and build responsive websites with great user experiences.</p>
+            </div>
+            <div class="skill-card">
+                <h3>C Programming</h3>
+                <p>Strong foundation in writing efficient programs and solving algorithmic problems.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Developing scalable, object-oriented applications with a focus on clean and reusable code.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="section-contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <form>
+            <div class="form-group">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Type your name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="Type your email address" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+                <div id="char-count">Characters: 0</div>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Designed by Nireeksha Acharya</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

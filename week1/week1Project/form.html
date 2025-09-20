@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Form validation</title>
+    <style>
+        body{
+            background-color:palevioletred ;
+            text-align: center;
+            min-height: 800px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .container{
+            background-color:rgb(255, 255, 255);
+      border: 2px solid black;
+      height: 400px;
+      width: 500px;
+      border-radius: 5px;
+        }
+        button{
+            background-color: rgb(5, 193, 5);
+        }
+        .header{
+            background:  #ccc9c9;
+            padding: 0.02px;
+        }
+        .form{
+            padding: auto;
+        }
+        .form-control{
+            margin-bottom: 10px;
+            position: relative;
+        }
+        .form-control label{
+            display: block;
+            font-family: inherit;
+            font-size: 20px;
+
+        }
+    </style>
+</head>
+<body>
+  
+    <div class="container">
+        <div class="header">
+            <h2>Create Account</h2>
+        </div>
+        <form class="form" id="form">
+            <div class="form-control">
+                <label>User Name</label>
+                <input type="text" placeholder="Enter the username" id="username"><br><br>
+                 <label>Email</label>
+                <input type="email" placeholder="Enter the emailId" id="email"><br><br>
+                 <label>Password</label>
+                <input type="password" placeholder="Enter the password" id="password"><br><br>
+                        </div>
+                        <button>Submit</button>
+        </form>
+    </div>
+</body>
+</html>
